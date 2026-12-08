@@ -207,6 +207,5 @@ Topics covered:
 
 ---
 
-**Learning Journey:** 20-Day LLM Learning Plan  
-**Day:** 02  
+**Learning Journey:** LLM Learning Plan  
 **Topic:** LLM Fundamentals

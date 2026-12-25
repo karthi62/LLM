@@ -161,5 +161,3 @@ Not every problem requires AI.
 Today I understood the basic AI ecosystem and how different technologies solve different problems.
 
 I also implemented a rule-based customer support message classifier using Python.
-
-**Next: Day 02 - LLM Fundamentals: What a Model Is.**
